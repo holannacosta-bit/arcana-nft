@@ -1,0 +1,634 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Arcana NFT — Descubra, colecione e negocie artefatos digitais únicos no marketplace de NFT mais inovador do universo Web3." />
+  <meta name="theme-color" content="#e040fb" />
+
+  <!-- Open Graph -->
+  <meta property="og:title"       content="Arcana NFT — Magical Digital Collectibles" />
+  <meta property="og:description" content="Discover 200+ magical artifacts. Hunt deadly beasts with incredible strength and unique abilities." />
+  <meta property="og:type"        content="website" />
+
+  <title>Arcana NFT — Magical Digital Collectibles</title>
+
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Orbitron:wght@700;900&family=Exo+2:wght@400;500;600;700;900&family=DM+Sans:ital,opsz,wght@0,9..40,400;0,9..40,500;1,9..40,400&display=swap"
+    rel="stylesheet"
+  />
+
+  <!-- Stylesheets — loaded in dependency order -->
+  <link rel="stylesheet" href="assets/css/variables.css" />
+  <link rel="stylesheet" href="assets/css/reset.css" />
+  <link rel="stylesheet" href="assets/css/components.css" />
+  <link rel="stylesheet" href="assets/css/sections.css" />
+</head>
+<body>
+
+  <!-- ── Particle Canvas Background ── -->
+  <canvas id="particles-canvas" aria-hidden="true"></canvas>
+
+  <!-- ══════════════════════════════════
+       NAVIGATION
+  ══════════════════════════════════ -->
+  <header class="nav" role="banner">
+    <div class="container">
+      <nav class="nav__inner" aria-label="Navegação principal">
+
+        <a href="#" class="nav__logo" aria-label="Arcana NFT — Página inicial">
+          Arcana
+        </a>
+
+        <!-- Desktop Menu -->
+        <ul class="nav__menu" role="list">
+          <li><a href="#colecoes"   class="nav__link">Coleções</a></li>
+          <li><a href="#recursos"   class="nav__link">Recursos</a></li>
+          <li><a href="#como-funciona" class="nav__link">Como Funciona</a></li>
+          <li><a href="#marketplace" class="nav__link">Marketplace</a></li>
+        </ul>
+
+        <!-- Desktop CTA -->
+        <div class="nav__cta">
+          <a href="#colecoes" class="btn btn--outline btn--sm">Explorar</a>
+          <a href="#cta"      class="btn btn--primary btn--sm">Conectar Carteira</a>
+        </div>
+
+        <!-- Mobile Hamburger -->
+        <button
+          class="nav__hamburger"
+          aria-label="Abrir menu"
+          aria-expanded="false"
+          aria-controls="mobile-menu"
+        >
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+
+      </nav>
+    </div>
+
+    <!-- Mobile Menu -->
+    <nav id="mobile-menu" class="nav__mobile" aria-label="Menu mobile">
+      <a href="#colecoes"      class="nav__link">Coleções</a>
+      <a href="#recursos"      class="nav__link">Recursos</a>
+      <a href="#como-funciona" class="nav__link">Como Funciona</a>
+      <a href="#marketplace"   class="nav__link">Marketplace</a>
+      <a href="#cta" class="btn btn--primary">Conectar Carteira</a>
+    </nav>
+  </header>
+
+
+  <main>
+
+    <!-- ══════════════════════════════════
+         HERO SECTION
+    ══════════════════════════════════ -->
+    <section class="hero section container" aria-labelledby="hero-title">
+
+      <!-- Ambient Glow Orbs -->
+      <div class="hero__glow-orb hero__glow-orb--1" aria-hidden="true"></div>
+      <div class="hero__glow-orb hero__glow-orb--2" aria-hidden="true"></div>
+
+      <!-- Left: Content -->
+      <div class="hero__content">
+
+        <div class="hero__label reveal">
+          <span class="badge badge--accent">
+            <span class="badge__dot" aria-hidden="true"></span>
+            Play &amp; Collect NFT
+          </span>
+        </div>
+
+        <h1 id="hero-title" class="hero__title reveal reveal-delay-1">
+          Bem-vindo ao mundo<br />
+          <em>mágico dos NFTs</em>
+        </h1>
+
+        <p class="hero__description reveal reveal-delay-2">
+          Descubra mais de 200 artefatos mágicos, cace bestas mortais com força
+          incrível e habilidades únicas. Treine, una e conquiste.
+        </p>
+
+        <div class="hero__actions reveal reveal-delay-3">
+          <a href="#colecoes" class="btn btn--primary btn--lg">
+            ✨ Explorar Coleções
+          </a>
+          <a href="#como-funciona" class="btn btn--outline btn--lg">
+            Como Funciona
+          </a>
+        </div>
+
+        <div class="hero__partners reveal reveal-delay-4">
+          <span class="hero__partners-label">Parceiros &amp; Apoiadores</span>
+          <div class="hero__partners-logos" aria-label="Logos dos parceiros">
+            <span class="hero__partner-name">breally</span>
+            <span class="hero__partner-name">AQUME</span>
+            <span class="hero__partner-name">NEXVAULT</span>
+          </div>
+        </div>
+
+      </div>
+
+      <!-- Right: Visual Card -->
+      <div class="hero__visual" aria-hidden="true">
+        <div class="hero__card-scene">
+
+          <!-- Main Featured Card -->
+          <article class="hero__featured-card">
+            <div class="hero__card-art">🧙‍♀️</div>
+            <div class="hero__card-info">
+              <p class="hero__card-collection">Arcana Genesis</p>
+              <h3 class="hero__card-name">Sorceress of the Veil</h3>
+              <div class="hero__card-price">
+                <span class="hero__card-eth">2.45 ETH</span>
+                <span class="badge badge--cyan">Raro</span>
+              </div>
+            </div>
+          </article>
+
+          <!-- Floating Info Badges -->
+          <div class="hero__float-badge hero__float-badge--1">
+            <p class="badge-title">Volume Total</p>
+            <p class="badge-value">$115M</p>
+          </div>
+
+          <div class="hero__float-badge hero__float-badge--2">
+            <p class="badge-title">Usuários Ativos</p>
+            <p class="badge-value">1M+</p>
+          </div>
+
+        </div>
+      </div>
+
+    </section>
+
+
+    <!-- ══════════════════════════════════
+         STATS SECTION
+    ══════════════════════════════════ -->
+    <section class="stats" aria-labelledby="stats-title">
+      <div class="container">
+        <h2 id="stats-title" class="sr-only">Estatísticas da plataforma</h2>
+
+        <div class="stats__grid">
+
+          <article class="stat-card reveal">
+            <p
+              class="stat-card__value"
+              data-counter="1"
+              data-suffix="M+"
+              aria-label="1 milhão de usuários ativos"
+            >1M+</p>
+            <p class="stat-card__label">Usuários Ativos</p>
+          </article>
+
+          <article class="stat-card reveal reveal-delay-1">
+            <p
+              class="stat-card__value"
+              data-counter="115"
+              data-suffix="M"
+              data-prefix="true"
+              aria-label="115 milhões de dólares já conquistados"
+            >$115M</p>
+            <p class="stat-card__label">Já Negociado</p>
+          </article>
+
+          <article class="stat-card reveal reveal-delay-2">
+            <p
+              class="stat-card__value"
+              data-counter="4.8"
+              data-suffix=""
+              aria-label="Avaliação média de 4.8"
+            >4.8</p>
+            <p class="stat-card__label">Avaliação Média</p>
+          </article>
+
+          <article class="stat-card reveal reveal-delay-3">
+            <p
+              class="stat-card__value"
+              data-counter="200"
+              data-suffix="+"
+              aria-label="200 coleções disponíveis"
+            >200+</p>
+            <p class="stat-card__label">Coleções</p>
+          </article>
+
+        </div>
+      </div>
+    </section>
+
+
+    <!-- ══════════════════════════════════
+         COLLECTIONS SECTION
+    ══════════════════════════════════ -->
+    <section id="colecoes" class="collections section" aria-labelledby="collections-title">
+      <div class="container">
+
+        <div class="collections__header">
+          <div>
+            <span class="section-label">Coleções em Destaque</span>
+            <h2 id="collections-title" class="collections__title reveal">
+              Descubra os NFTs mais<br />poderosos do universo
+            </h2>
+          </div>
+          <a href="#marketplace" class="btn btn--outline reveal">Ver Tudo →</a>
+        </div>
+
+        <div class="collections__grid">
+
+          <!-- Card 1 -->
+          <article class="nft-card reveal">
+            <div class="nft-card__media">
+              <div class="nft-card__art" style="background: linear-gradient(135deg, #1a0a2e, #2d1b69);">
+                🐉
+              </div>
+              <div class="nft-card__overlay">
+                <button class="btn btn--primary nft-card__quick-buy btn--sm">
+                  Comprar Agora
+                </button>
+              </div>
+            </div>
+            <div class="nft-card__body">
+              <p class="nft-card__collection">Dragon Lords</p>
+              <h3 class="nft-card__name">Crimson Overlord</h3>
+              <div class="nft-card__footer">
+                <div>
+                  <p class="nft-card__price-label">Preço Atual</p>
+                  <p class="nft-card__price-value">3.20 ETH</p>
+                </div>
+                <div class="nft-card__likes">
+                  ♥ <span>284</span>
+                </div>
+              </div>
+            </div>
+          </article>
+
+          <!-- Card 2 -->
+          <article class="nft-card reveal reveal-delay-1">
+            <div class="nft-card__media">
+              <div class="nft-card__art" style="background: linear-gradient(135deg, #0a1a2e, #003366);">
+                🧜‍♀️
+              </div>
+              <div class="nft-card__overlay">
+                <button class="btn btn--primary nft-card__quick-buy btn--sm">
+                  Comprar Agora
+                </button>
+              </div>
+            </div>
+            <div class="nft-card__body">
+              <p class="nft-card__collection">Ocean Mystics</p>
+              <h3 class="nft-card__name">Tide Empress</h3>
+              <div class="nft-card__footer">
+                <div>
+                  <p class="nft-card__price-label">Preço Atual</p>
+                  <p class="nft-card__price-value">1.85 ETH</p>
+                </div>
+                <div class="nft-card__likes">
+                  ♥ <span>197</span>
+                </div>
+              </div>
+            </div>
+          </article>
+
+          <!-- Card 3 -->
+          <article class="nft-card reveal reveal-delay-2">
+            <div class="nft-card__media">
+              <div class="nft-card__art" style="background: linear-gradient(135deg, #1a1a0a, #4a3800);">
+                🦅
+              </div>
+              <div class="nft-card__overlay">
+                <button class="btn btn--primary nft-card__quick-buy btn--sm">
+                  Comprar Agora
+                </button>
+              </div>
+            </div>
+            <div class="nft-card__body">
+              <p class="nft-card__collection">Sky Hunters</p>
+              <h3 class="nft-card__name">Storm Sovereign</h3>
+              <div class="nft-card__footer">
+                <div>
+                  <p class="nft-card__price-label">Preço Atual</p>
+                  <p class="nft-card__price-value">4.60 ETH</p>
+                </div>
+                <div class="nft-card__likes">
+                  ♥ <span>412</span>
+                </div>
+              </div>
+            </div>
+          </article>
+
+          <!-- Card 4 -->
+          <article class="nft-card reveal reveal-delay-3">
+            <div class="nft-card__media">
+              <div class="nft-card__art" style="background: linear-gradient(135deg, #0f1a0a, #1a3300);">
+                🧚
+              </div>
+              <div class="nft-card__overlay">
+                <button class="btn btn--primary nft-card__quick-buy btn--sm">
+                  Comprar Agora
+                </button>
+              </div>
+            </div>
+            <div class="nft-card__body">
+              <p class="nft-card__collection">Fae Realm</p>
+              <h3 class="nft-card__name">Ember Sprite</h3>
+              <div class="nft-card__footer">
+                <div>
+                  <p class="nft-card__price-label">Preço Atual</p>
+                  <p class="nft-card__price-value">0.98 ETH</p>
+                </div>
+                <div class="nft-card__likes">
+                  ♥ <span>143</span>
+                </div>
+              </div>
+            </div>
+          </article>
+
+        </div>
+      </div>
+    </section>
+
+
+    <!-- ══════════════════════════════════
+         FEATURES SECTION
+    ══════════════════════════════════ -->
+    <section id="recursos" class="features section" aria-labelledby="features-title">
+      <div class="container">
+
+        <header class="features__header">
+          <span class="section-label">Conceito Base</span>
+          <h2 id="features-title" class="features__title reveal">
+            Colecione, Lute e <em class="gradient-text">Evolua</em>
+          </h2>
+          <p class="features__desc reveal reveal-delay-1">
+            Cada NFT é um ser único com poderes especiais. Treine sua equipe,
+            conquiste batalhas e suba no ranking global.
+          </p>
+        </header>
+
+        <div class="features__grid">
+
+          <article class="feature-card reveal">
+            <div class="feature-card__icon" aria-hidden="true">⚔️</div>
+            <h3 class="feature-card__title">Auto-Battler</h3>
+            <p class="feature-card__desc">
+              Monte seu esquadrão e deixe a batalha acontecer automaticamente.
+              Estratégia e raridade determinam o vencedor.
+            </p>
+          </article>
+
+          <article class="feature-card reveal reveal-delay-1">
+            <div class="feature-card__icon" aria-hidden="true">🏆</div>
+            <h3 class="feature-card__title">Ranking Global</h3>
+            <p class="feature-card__desc">
+              Compita com jogadores do mundo inteiro. Os melhores ganham
+              recompensas exclusivas em ETH e NFTs raros.
+            </p>
+          </article>
+
+          <article class="feature-card reveal reveal-delay-2">
+            <div class="feature-card__icon" aria-hidden="true">🔮</div>
+            <h3 class="feature-card__title">Fusão de Artefatos</h3>
+            <p class="feature-card__desc">
+              Combine dois NFTs para criar um mais poderoso. A fusão pode
+              revelar habilidades ocultas e raridades únicas.
+            </p>
+          </article>
+
+          <article class="feature-card reveal reveal-delay-3">
+            <div class="feature-card__icon" aria-hidden="true">🌐</div>
+            <h3 class="feature-card__title">Marketplace P2P</h3>
+            <p class="feature-card__desc">
+              Negocie diretamente com outros colecionadores. Zero taxas
+              ocultas. Transparência total na blockchain.
+            </p>
+          </article>
+
+          <article class="feature-card reveal reveal-delay-4">
+            <div class="feature-card__icon" aria-hidden="true">🎲</div>
+            <h3 class="feature-card__title">Drop Sazonal</h3>
+            <p class="feature-card__desc">
+              Novos artefatos lançados a cada temporada. Seja o primeiro
+              a capturar a próxima lenda.
+            </p>
+          </article>
+
+          <article class="feature-card reveal reveal-delay-5">
+            <div class="feature-card__icon" aria-hidden="true">🔐</div>
+            <h3 class="feature-card__title">Propriedade Real</h3>
+            <p class="feature-card__desc">
+              Seus ativos são seus. Armazenados na blockchain Ethereum com
+              propriedade verificável e imutável.
+            </p>
+          </article>
+
+        </div>
+      </div>
+    </section>
+
+
+    <!-- ══════════════════════════════════
+         HOW IT WORKS SECTION
+    ══════════════════════════════════ -->
+    <section id="como-funciona" class="how-it-works section" aria-labelledby="how-title">
+      <div class="container">
+        <div class="how-it-works__inner">
+
+          <!-- Left: Visual -->
+          <div class="how-it-works__visual" aria-hidden="true">
+            <div class="how-it-works__art">
+              <div class="how-it-works__art-ring how-it-works__art-ring--3"></div>
+              <div class="how-it-works__art-ring how-it-works__art-ring--2"></div>
+              <div class="how-it-works__art-ring how-it-works__art-ring--1"></div>
+              <div class="how-it-works__art-emoji">🧙</div>
+            </div>
+          </div>
+
+          <!-- Right: Steps -->
+          <div class="how-it-works__content">
+            <span class="section-label">Como Funciona</span>
+            <h2 id="how-title" class="how-it-works__title reveal">
+              Comece sua jornada<br />em 3 passos simples
+            </h2>
+            <p class="how-it-works__desc reveal reveal-delay-1">
+              Sem complicações. Do zero ao seu primeiro NFT em minutos,
+              com total segurança e transparência.
+            </p>
+
+            <ol class="how-it-works__steps" aria-label="Passos para começar">
+
+              <li class="step-card reveal reveal-delay-2">
+                <div class="step-card__number" aria-hidden="true">01</div>
+                <div class="step-card__content">
+                  <h3 class="step-card__title">Conecte sua Carteira</h3>
+                  <p class="step-card__desc">
+                    Use MetaMask ou qualquer carteira Web3 compatível. O processo
+                    leva menos de um minuto e é completamente seguro.
+                  </p>
+                </div>
+              </li>
+
+              <li class="step-card reveal reveal-delay-3">
+                <div class="step-card__number" aria-hidden="true">02</div>
+                <div class="step-card__content">
+                  <h3 class="step-card__title">Escolha seus Artefatos</h3>
+                  <p class="step-card__desc">
+                    Explore centenas de NFTs com atributos únicos. Filtre por raridade,
+                    poder e coleção para encontrar os perfeitos para você.
+                  </p>
+                </div>
+              </li>
+
+              <li class="step-card reveal reveal-delay-4">
+                <div class="step-card__number" aria-hidden="true">03</div>
+                <div class="step-card__content">
+                  <h3 class="step-card__title">Lute e Lucre</h3>
+                  <p class="step-card__desc">
+                    Participe de batalhas, suba no ranking e ganhe recompensas reais.
+                    Venda seus NFTs valorizados no marketplace P2P.
+                  </p>
+                </div>
+              </li>
+
+            </ol>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+
+    <!-- ══════════════════════════════════
+         CTA SECTION
+    ══════════════════════════════════ -->
+    <section id="cta" class="cta-section section" aria-labelledby="cta-title">
+      <div class="container">
+        <div class="cta-section__inner">
+
+          <!-- Ambient Glows -->
+          <div class="cta-section__glow cta-section__glow--1" aria-hidden="true"></div>
+          <div class="cta-section__glow cta-section__glow--2" aria-hidden="true"></div>
+
+          <h2 id="cta-title" class="cta-section__title reveal">
+            Pronto para entrar no<br />
+            <span class="gradient-text">Mundo Mágico?</span>
+          </h2>
+
+          <p class="cta-section__desc reveal reveal-delay-1">
+            Junte-se a mais de 1 milhão de colecionadores. Comece com qualquer
+            orçamento e construa seu legado digital hoje.
+          </p>
+
+          <div class="cta-section__actions reveal reveal-delay-2">
+            <a href="#colecoes" class="btn btn--primary btn--lg">
+              ✨ Começar Agora — Grátis
+            </a>
+            <a href="#recursos" class="btn btn--outline btn--lg">
+              Saiba Mais
+            </a>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+
+  <!-- ══════════════════════════════════
+       FOOTER
+  ══════════════════════════════════ -->
+  <footer class="footer" role="contentinfo">
+    <div class="container">
+
+      <div class="footer__grid">
+
+        <!-- Brand Column -->
+        <div class="footer__brand">
+          <p class="footer__brand-logo">Arcana</p>
+          <p class="footer__brand-desc">
+            O marketplace de NFTs mais inovador. Descubra, colecione e
+            negocie artefatos digitais únicos na blockchain Ethereum.
+          </p>
+          <nav class="footer__social" aria-label="Redes sociais">
+            <a href="#" class="footer__social-link" aria-label="Twitter">𝕏</a>
+            <a href="#" class="footer__social-link" aria-label="Discord">💬</a>
+            <a href="#" class="footer__social-link" aria-label="Instagram">📷</a>
+            <a href="#" class="footer__social-link" aria-label="YouTube">▶</a>
+          </nav>
+        </div>
+
+        <!-- Marketplace Column -->
+        <div>
+          <h3 class="footer__col-title">Marketplace</h3>
+          <ul class="footer__links" role="list">
+            <li><a href="#" class="footer__link">Explorar</a></li>
+            <li><a href="#" class="footer__link">Coleções</a></li>
+            <li><a href="#" class="footer__link">Ranking</a></li>
+            <li><a href="#" class="footer__link">Leilões</a></li>
+          </ul>
+        </div>
+
+        <!-- Platform Column -->
+        <div>
+          <h3 class="footer__col-title">Plataforma</h3>
+          <ul class="footer__links" role="list">
+            <li><a href="#" class="footer__link">Como Funciona</a></li>
+            <li><a href="#" class="footer__link">Criadores</a></li>
+            <li><a href="#" class="footer__link">Desenvolvedores</a></li>
+            <li><a href="#" class="footer__link">Documentação</a></li>
+          </ul>
+        </div>
+
+        <!-- Company Column -->
+        <div>
+          <h3 class="footer__col-title">Empresa</h3>
+          <ul class="footer__links" role="list">
+            <li><a href="#" class="footer__link">Sobre Nós</a></li>
+            <li><a href="#" class="footer__link">Blog</a></li>
+            <li><a href="#" class="footer__link">Carreiras</a></li>
+            <li><a href="#" class="footer__link">Contato</a></li>
+          </ul>
+        </div>
+
+      </div>
+
+      <div class="footer__bottom">
+        <p>© 2025 Arcana NFT. Todos os direitos reservados.</p>
+        <nav aria-label="Links legais">
+          <a href="#" class="footer__link">Privacidade</a>
+          &nbsp;·&nbsp;
+          <a href="#" class="footer__link">Termos</a>
+          &nbsp;·&nbsp;
+          <a href="#" class="footer__link">Cookies</a>
+        </nav>
+      </div>
+
+    </div>
+  </footer>
+
+  <!-- Screen-reader only utility -->
+  <style>
+    .sr-only {
+      position: absolute;
+      width: 1px;
+      height: 1px;
+      padding: 0;
+      margin: -1px;
+      overflow: hidden;
+      clip: rect(0, 0, 0, 0);
+      white-space: nowrap;
+      border-width: 0;
+    }
+  </style>
+
+  <!-- JavaScript — deferred for performance -->
+  <script src="assets/js/main.js" defer></script>
+
+</body>
+</html>
